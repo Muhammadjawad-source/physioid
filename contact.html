@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Health Blog | PHYSIOID</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .blog-search-bar {
+            max-width: 600px;
+            margin: -30px auto 50px;
+            background: var(--clr-white);
+            padding: 10px;
+            border-radius: 50px;
+            box-shadow: var(--shadow-md);
+            display: flex;
+            position: relative;
+            z-index: 10;
+        }
+
+        .blog-search-bar input {
+            border: none;
+            padding: 15px 25px;
+            width: 100%;
+            border-radius: 50px;
+            outline: none;
+            font-size: 1rem;
+            font-family: var(--font-primary);
+        }
+
+        .blog-search-bar button {
+            background: var(--clr-blue);
+            color: var(--clr-white);
+            border: none;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            cursor: pointer;
+            transition: var(--transition-normal);
+        }
+
+        .blog-search-bar button:hover {
+            background: var(--clr-blue-dark);
+        }
+
+        .blog-card {
+            background: var(--clr-white);
+            border-radius: var(--border-radius-lg);
+            overflow: hidden;
+            box-shadow: var(--shadow-sm);
+            border: 1px solid var(--clr-slate-light);
+            transition: var(--transition-normal);
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+        }
+
+        .blog-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-md);
+            border-color: var(--clr-blue-light);
+        }
+
+        .blog-img {
+            height: 220px;
+            background: var(--clr-blue-light);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--clr-blue);
+            font-size: 3rem;
+        }
+
+        .blog-content {
+            padding: 25px;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .blog-meta {
+            display: flex;
+            gap: 15px;
+            font-size: 0.85rem;
+            color: var(--clr-slate);
+            margin-bottom: 10px;
+        }
+
+        .blog-meta span {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .blog-content h3 {
+            font-size: 1.25rem;
+            margin-bottom: 10px;
+        }
+
+        .blog-content h3 a {
+            color: var(--clr-black);
+        }
+
+        .blog-content h3 a:hover {
+            color: var(--clr-blue);
+        }
+
+        .blog-content p {
+            color: var(--clr-slate);
+            font-size: 0.95rem;
+            margin-bottom: 20px;
+            flex-grow: 1;
+        }
+
+        .read-more {
+            font-weight: 600;
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+        }
+    </style>
+</head>
+
+<body>
+    <header class="header">
+        <div class="container layout-navbar">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-staff-snake logo-icon"></i>
+                <span class="logo-medical">PHYSIO</span><span class="logo-wellness">ID</span>
+            </a>
+
+            <nav class="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About Us</a></li>
+                    <li><a href="services.html" class="nav-link">Services</a></li>
+                    <li><a href="resource.html" class="nav-link">Resources</a></li>
+                    <li><a href="blogs.html" class="nav-link active">Blog</a></li>
+                    <li><a href="faqs.html" class="nav-link">FAQs</a></li>
+                    <li><a href="career.html" class="nav-link">Career</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact Us</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="contact.html" class="btn btn-primary">Book Appointment</a>
+                <button class="menu-toggle" aria-label="Toggle navigation">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Page Header -->
+        <section class="page-header bg-light section-padding text-center" style="padding-bottom: 100px;">
+            <div class="container">
+                <h1 class="mt-2">Health & Wellness Blog</h1>
+                <p>Read the latest articles on injury prevention, recovery strategies, and mobility by our experts.</p>
+            </div>
+        </section>
+
+        <!-- Search Bar -->
+        <div class="container">
+            <div class="blog-search-bar">
+                <input type="text" placeholder="Search for articles, conditions, tips...">
+                <button aria-label="Search"><i class="fa-solid fa-magnifying-glass"></i></button>
+            </div>
+        </div>
+
+        <!-- Blog Grid -->
+        <section class="blog-list section-padding" style="padding-top: 0;">
+            <div class="container grid grid-3">
+
+                <!-- Blog 1 -->
+                <article class="blog-card">
+                    <div class="blog-img"><i class="fa-solid fa-person-walking"></i></div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span><i class="fa-regular fa-calendar"></i> Oct 12, 2026</span>
+                            <span><i class="fa-solid fa-tag"></i> Orthopedics</span>
+                        </div>
+                        <h3><a href="#">The Importance of Posture in Daily Life</a></h3>
+                        <p>How the way you sit and stand affects your joint health over the years, and what you can do
+                            immediately to fix it.</p>
+                        <div>
+                            <a href="#" class="read-more">Read Article <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Blog 2 -->
+                <article class="blog-card">
+                    <div class="blog-img"><i class="fa-solid fa-dumbbell"></i></div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span><i class="fa-regular fa-calendar"></i> Oct 05, 2026</span>
+                            <span><i class="fa-solid fa-tag"></i> Sports</span>
+                        </div>
+                        <h3><a href="#">Returning to Sports After an ACL Tear</a></h3>
+                        <p>A comprehensive step-by-step guide to safe return-to-play protocols for athletes following
+                            knee surgery.</p>
+                        <div>
+                            <a href="#" class="read-more">Read Article <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Blog 3 -->
+                <article class="blog-card">
+                    <div class="blog-img"><i class="fa-solid fa-user-injured"></i></div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span><i class="fa-regular fa-calendar"></i> Sep 28, 2026</span>
+                            <span><i class="fa-solid fa-tag"></i> Recovery</span>
+                        </div>
+                        <h3><a href="#">Managing Chronic Lower Back Pain</a></h3>
+                        <p>Evidence-based methodologies to mitigate consistent lumbar pain without resorting directly to
+                            medications.</p>
+                        <div>
+                            <a href="#" class="read-more">Read Article <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <a href="index.html" class="logo footer-logo">
+                    <i class="fa-solid fa-staff-snake logo-icon"></i>
+                    <span class="logo-medical text-white">PHYSIO</span><span class="logo-wellness text-green">ID</span>
+                </a>
+                <p class="footer-desc">Evidence-based movement health following international medical standards. Your
+                    partner in physical therapy and wellness.</p>
+            </div>
+
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>Contact Info</h3>
+                <ul class="footer-contact">
+                    <li><i class="fa-solid fa-location-dot"></i> 123 Health Ave, Wellness City</li>
+                    <li><a href="tel:+1234567890"><i class="fa-solid fa-phone"></i> +1 (234) 567-890</a></li>
+                    <li><a href="mailto:info@physioid.com"><i class="fa-solid fa-envelope"></i> info@physioid.com</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 PHYSIOID Physical Therapy & Wellness. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Careers | PHYSIOID</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .job-card {
+            background: var(--clr-white);
+            border: 1px solid var(--clr-slate-light);
+            border-radius: var(--border-radius-md);
+            padding: 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+            transition: var(--transition-normal);
+            box-shadow: var(--shadow-sm);
+        }
+
+        .job-card:hover {
+            box-shadow: var(--shadow-md);
+            border-color: var(--clr-blue);
+        }
+
+        .job-info h3 {
+            font-size: 1.25rem;
+            margin-bottom: 5px;
+        }
+
+        .job-meta {
+            color: var(--clr-slate);
+            font-size: 0.9rem;
+            display: flex;
+            gap: 15px;
+            align-items: center;
+        }
+
+        .job-meta span {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        @media (max-width: 768px) {
+            .job-card {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header class="header">
+        <div class="container layout-navbar">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-staff-snake logo-icon"></i>
+                <span class="logo-medical">PHYSIO</span><span class="logo-wellness">ID</span>
+            </a>
+
+            <nav class="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About Us</a></li>
+                    <li><a href="services.html" class="nav-link">Services</a></li>
+                    <li><a href="resource.html" class="nav-link">Resources</a></li>
+                    <li><a href="blogs.html" class="nav-link">Blog</a></li>
+                    <li><a href="faqs.html" class="nav-link">FAQs</a></li>
+                    <li><a href="career.html" class="nav-link active">Career</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact Us</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="contact.html" class="btn btn-primary">Book Appointment</a>
+                <button class="menu-toggle" aria-label="Toggle navigation">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Page Header -->
+        <section class="page-header bg-light section-padding text-center">
+            <div class="container">
+                <h1 class="mt-2">Join Our Team</h1>
+                <p>Build a rewarding career at a clinic dedicated to international medical standards and true excellence
+                    in patient care.</p>
+            </div>
+        </section>
+
+        <!-- Intro -->
+        <section class="section-padding text-center">
+            <div class="container" style="max-width: 700px;">
+                <h2 style="margin-bottom: 20px;">Why Work With Us?</h2>
+                <p>At PHYSIOID, we foster a culture of continuous learning and professional growth under the guidance of
+                    Dr. Muhammad Laeeq. If you are passionate about evidence-based movement health and changing
+                    patients' lives, we want to hear from you.</p>
+            </div>
+        </section>
+
+        <!-- Current Openings -->
+        <section class="section-padding bg-light">
+            <div class="container" style="max-width: 900px;">
+                <h2 class="text-center" style="margin-bottom: 40px;">Current Openings</h2>
+
+                <div class="job-card">
+                    <div class="job-info">
+                        <h3>Orthopedic Physiotherapist</h3>
+                        <div class="job-meta">
+                            <span><i class="fa-solid fa-location-dot"></i> Wellness City</span>
+                            <span><i class="fa-solid fa-clock"></i> Full Time</span>
+                        </div>
+                    </div>
+                    <a href="mailto:careers@physioid.com" class="btn btn-outline">Apply Now <i
+                            class="fa-solid fa-paper-plane"></i></a>
+                </div>
+
+                <div class="job-card">
+                    <div class="job-info">
+                        <h3>Clinic Receptionist</h3>
+                        <div class="job-meta">
+                            <span><i class="fa-solid fa-location-dot"></i> Wellness City</span>
+                            <span><i class="fa-solid fa-clock"></i> Full Time</span>
+                        </div>
+                    </div>
+                    <a href="mailto:careers@physioid.com" class="btn btn-outline">Apply Now <i
+                            class="fa-solid fa-paper-plane"></i></a>
+                </div>
+
+                <div class="text-center mt-4">
+                    <p style="color: var(--clr-slate);">Don't see a role that fits? Send your resume to <a
+                            href="mailto:careers@physioid.com"
+                            style="color: var(--clr-blue); font-weight: 600;">careers@physioid.com</a> and we will keep
+                        you in mind for future opportunities.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 PHYSIOID Physical Therapy & Wellness. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

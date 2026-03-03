@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQs | PHYSIOID</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .faq-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .faq-item {
+            background: var(--clr-white);
+            border: 1px solid var(--clr-slate-light);
+            margin-bottom: 20px;
+            border-radius: var(--border-radius-md);
+            overflow: hidden;
+            transition: var(--transition-normal);
+            box-shadow: var(--shadow-sm);
+        }
+
+        .faq-item.active {
+            border-color: var(--clr-blue);
+            box-shadow: var(--shadow-md);
+        }
+
+        .faq-question {
+            padding: 20px 25px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            cursor: pointer;
+            font-size: 1.125rem;
+            font-weight: 600;
+            color: var(--clr-black);
+            background: transparent;
+            border: none;
+            width: 100%;
+            text-align: left;
+            font-family: var(--font-primary);
+        }
+
+        .faq-question i {
+            color: var(--clr-blue);
+            transition: var(--transition-normal);
+        }
+
+        .faq-item.active .faq-question {
+            color: var(--clr-blue);
+        }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease-out;
+            background: var(--clr-bg-light);
+        }
+
+        .faq-answer-content {
+            padding: 0 25px 25px;
+            color: var(--clr-slate);
+        }
+    </style>
+</head>
+
+<body>
+    <header class="header">
+        <div class="container layout-navbar">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-staff-snake logo-icon"></i>
+                <span class="logo-medical">PHYSIO</span><span class="logo-wellness">ID</span>
+            </a>
+
+            <nav class="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About Us</a></li>
+                    <li><a href="services.html" class="nav-link">Services</a></li>
+                    <li><a href="resource.html" class="nav-link">Resources</a></li>
+                    <li><a href="blogs.html" class="nav-link">Blog</a></li>
+                    <li><a href="faqs.html" class="nav-link active">FAQs</a></li>
+                    <li><a href="career.html" class="nav-link">Career</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact Us</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="contact.html" class="btn btn-primary">Book Appointment</a>
+                <button class="menu-toggle" aria-label="Toggle navigation">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Page Header -->
+        <section class="page-header bg-light section-padding text-center">
+            <div class="container">
+                <h1 class="mt-2">Frequently Asked Questions</h1>
+                <p>Common patient queries about our treatments, insurance, and what to expect during a visit.</p>
+            </div>
+        </section>
+
+        <!-- FAQs Accordion -->
+        <section class="faq-section section-padding">
+            <div class="container faq-container">
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        What should I expect during my first visit?
+                        <i class="fa-solid fa-plus"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            <p>Your first visit will involve a comprehensive evaluation by Dr. Muhammad Laeeq. We will
+                                discuss your medical history, current symptoms, and goals. Based on the physical
+                                assessment, a personalized treatment plan will be developed and discussed with you.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        Do I need a doctor's referral to see a physical therapist?
+                        <i class="fa-solid fa-plus"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            <p>In many cases, you can access physical therapy directly without a referral through Direct
+                                Access laws, though this may depend on your specific insurance provider. Please contact
+                                our office so we can verify the requirements for your policy.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        What should I wear to my appointment?
+                        <i class="fa-solid fa-plus"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            <p>We recommend wearing comfortable, loose-fitting clothing that allows the therapist easy
+                                access to the area being treated (e.g., shorts for knee issues, or a tank top for
+                                shoulder issues). Athletic shoes are strictly advised.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        How long does a typical physical therapy session last?
+                        <i class="fa-solid fa-plus"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            <p>Initial evaluations usually take 60 minutes. Follow-up treatment sessions generally range
+                                from 45 to 60 minutes depending on your specific recovery protocol and the modalities
+                                used.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        Are your therapists licensed and certified to international standards?
+                        <i class="fa-solid fa-plus"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            <p>Yes. Dr. Muhammad Laeeq and the entire clinical team continually update their skills and
+                                maintain credentials consistent with the latest global and evidence-based standards.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <!-- Footer content... -->
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 PHYSIOID Physical Therapy & Wellness. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
